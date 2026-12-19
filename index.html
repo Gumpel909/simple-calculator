@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>ВГТУ / JavaScript</header>
+  <h1>Калькулятор</h1>
+  <form>
+    <label>Первое число<input type="number" step="any" required id="a"></label>
+    <label>Действие<select id="op">
+      <option>+</option><option>−</option><option>×</option><option>÷</option>
+    </select></label>
+    <label>Второе число<input type="number" step="any" required id="b"></label>
+    <button>Вычислить</button>
+    <output id="answer" aria-live="polite">Результат появится здесь</output>
+  </form>
+</main>
+</body>
+</html>
